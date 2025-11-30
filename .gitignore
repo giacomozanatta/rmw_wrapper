@@ -1,0 +1,70 @@
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Compiled static libraries
+*.a
+*.lib
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.pdb
+*.idb
+*.class
+
+# Build directories
+/build/
+/bin/
+/Debug/
+/Release/
+
+# CMake files (if using CMake)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE/project files
+# Visual Studio
+*.vcxproj*
+*.sln
+*.user
+*.opensdf
+*.sdf
+*.ipch
+*.VC.db
+*.VC.opendb
+
+# CLion
+.idea/
+*.iml
+cmake-build-*/
+
+# Code::Blocks
+*.cbp
+*.layout
+
+# Qt Creator
+*.pro.user*
+*.qbs.user*
+*.moc
+*.qmlc
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
